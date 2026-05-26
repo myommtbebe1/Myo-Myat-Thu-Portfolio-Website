@@ -16,8 +16,8 @@ export default function AboutSection() {
             </p>
             <div className="text-center mb-4">
               <div class="mb-4">
-              <a href="/public/image/MyoMyatThu_CV.pdf" download><button className="btn btn-danger rounded-pill shadow-sm mx-2 abouta">Download CV Form</button></a> 
-              <a href="/public/image/FrontendAndGraphicDesinger.pdf" download><button className="btn btn-danger rounded-pill shadow-sm">Download Portfolio</button></a> 
+              <a href="/image/MyoMyatThu_CV.pdf" download><button className="btn btn-danger rounded-pill shadow-sm mx-2 abouta">Download CV Form</button></a> 
+              <a href="/image/FrontendAndGraphicDesinger.pdf" download><button className="btn btn-danger rounded-pill shadow-sm">Download Portfolio</button></a> 
               
               </div>
               <a href="https://www.linkedin.com/in/myo-myat-thu-59a9061b3/"><i className="fa-brands fa-linkedin fs-3 mx-3 text-muted" /></a>
