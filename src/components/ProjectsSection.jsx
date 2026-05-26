@@ -6,7 +6,7 @@ export default function ProjectsSection() {
   return (
     <section id="projects">
       <div className="container">
-        <h2 className="text-center mb-5" style={{ margin: '150px 0px' }}>Featured Projects</h2>
+        <h2 className="text-center mb-5" style={{ margin: '50px 0px' }}>Featured Projects</h2>
         <div className="row row-cols-1 row-cols-md-3 g-4 mx-4">
           {projects.map((project) => (
             <div className="col d-flex" key={project.title}>

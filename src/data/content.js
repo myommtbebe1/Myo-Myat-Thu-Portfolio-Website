@@ -1,19 +1,15 @@
-export const skillColumns = [
-  [
-    { name: 'Html/CSS', width: '90%', label: '90%' },
-    { name: 'JavaScript', width: '90%', label: '90%' },
-    { name: 'Bootstrap', width: '80%', label: '80%' },
-    { name: 'PHP/Laravel', width: '60%', label: '60%' },
-    { name: 'Adobe Photoshop', width: '85%', label: '85%' },
-    { name: 'Blender 3D', width: '65%', label: '65%' }
-  ],
-  [
-    { name: 'React js', width: '60%', label: '60%' },
-    { name: 'Vue js', width: '60%', label: '60%' },
-    { name: 'Figma', width: '70%', label: '70%' },
-    { name: 'Adobe Illustrator', width: '70%', label: '70%' },
-    { name: 'Git/Github', width: '75%', label: '75%' }
-  ]
+export const skills = [
+  { name: 'Html/CSS', width: '90%', label: '90%', category: 'tech' },
+  { name: 'JavaScript', width: '90%', label: '90%', category: 'tech' },
+  { name: 'Bootstrap', width: '80%', label: '80%', category: 'tech' },
+  { name: 'PHP/Laravel', width: '60%', label: '60%', category: 'tech' },
+  { name: 'React js', width: '60%', label: '60%', category: 'tech' },
+  { name: 'Vue js', width: '60%', label: '60%', category: 'tech' },
+  { name: 'Git/Github', width: '75%', label: '75%', category: 'tech' },
+  { name: 'Adobe Photoshop', width: '85%', label: '85%', category: 'graphic' },
+  { name: 'Blender 3D', width: '65%', label: '65%', category: 'graphic' },
+  { name: 'Figma', width: '70%', label: '70%', category: 'graphic' },
+  { name: 'Adobe Illustrator', width: '70%', label: '70%', category: 'graphic' }
 ];
 
 export const projects = [

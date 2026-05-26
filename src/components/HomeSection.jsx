@@ -4,18 +4,15 @@ export default function HomeSection() {
   return (
     <section id="home">
       <div className="container">
-        <div className="row vh-100 align-items-center align-content-center px-5">
-          <div className="col-md-6 text-center" style={{ marginTop: '-200px' }}>
+        <div className="row home-hero-row px-3 px-md-5">
+          <div className="col-md-6 text-center home-photo-col home-photo-slide-down">
             <img
               src="/image/myphoto.png"
-              className="rounded rounded-circle"
+              className="home-photo"
               alt="Myo Myat Thu"
-              width="100%"
-              height="100%"
-              style={{ objectFit: 'cover' }}
             />
           </div>
-          <div className="col-md-6 order-md-first mt-4 home-intro-up">
+          <div className="col-md-6 order-md-first home-intro-up home-intro-col">
             <p className="text-muted">Hello I am</p>
             <h1 className="text-danger text-uppercase fw-bold">Frontend Developer and Graphic Desinger</h1>
             <h2 className="text-secondary">Myo Myat Thu</h2>
