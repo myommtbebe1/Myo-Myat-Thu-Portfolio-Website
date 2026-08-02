@@ -68,10 +68,10 @@ export default function Navbar() {
   };
 
   return (
-    <nav ref={navRef} className="navbar navbar-expand-lg portfolio-navbar sticky-top">
+    <nav ref={navRef} className="navbar navbar-expand-lg portfolio-navbar  sticky-top">
       <div className="container-fluid portfolio-navbar-container">
         <a className="navbar-brand text-danger portfolio-navbar-brand" href="#home">
-          Portfolio
+          <span className="portfolio-brand-script">P</span>ortfolio
         </a>
         <button
           className="navbar-toggler portfolio-navbar-toggler"

@@ -4,7 +4,7 @@ export default function ContactSection() {
   return (
     <section id="contact" className="contact-section">
       <div className="container contact-section-container">
-        <div className="contact-card">
+        <div className="contact-card reveal reveal-pop">
           <h2 className="contact-page-title text-danger">Get in Touch</h2>
           <p className="contact-page-lead">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
           <div className="row g-4 g-lg-5 contact-layout-row">

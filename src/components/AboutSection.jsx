@@ -4,9 +4,9 @@ export default function AboutSection() {
   return (
     <section id="about">
       <div className="container">
-        <h2 className="text-center mb-5">About Me</h2>
+        <h2 className="text-center mb-5 reveal reveal-pop">About Me</h2>
         <div className="row px-5">
-          <div className="col-md-6">
+          <div className="col-md-6 reveal reveal-slide-left reveal-delay-1">
             <h4 className="text-muted text-center mb-3">Passionate Web Developer & Tech Creator</h4>
             <p className="text-center lh-lg">
               Currently, I am pursuing a Bachelor degree in Information and Communication Technology at Rangsit University, building on my foundation from a diploma at PSB Academy.
@@ -17,7 +17,7 @@ export default function AboutSection() {
             <div className="text-center mb-4">
               <div class="mb-4">
               <a href="/image/MyoMyatThu_CV.pdf" download><button className="btn btn-danger rounded-pill shadow-sm mx-2 abouta">Download CV Form</button></a> 
-              <a href="/image/FrontendAndGraphicDesinger.pdf" download><button className="btn btn-danger rounded-pill shadow-sm">Download Portfolio</button></a> 
+              <a href="/image/MyoMyatThuPortfolio.pdf" download><button className="btn btn-danger rounded-pill shadow-sm">Download Portfolio</button></a> 
               
               </div>
               <a href="https://www.linkedin.com/in/myo-myat-thu-59a9061b3/"><i className="fa-brands fa-linkedin fs-3 mx-3 text-muted" /></a>
@@ -25,10 +25,10 @@ export default function AboutSection() {
               <a href="https://www.behance.net/myomyatthu1"><i className="fa-brands fa-square-behance fs-3 me-3 text-muted" /></a>
             </div>
           </div>
-          <div className="col-md-6">
+          <div className="col-md-6 reveal reveal-slide-right reveal-delay-2">
             <div className="col px-4">
               <div className="row">
-                <div className="card border-danger mb-3" style={{ maxWidth: '30rem' }}>
+                <div className="card border-danger mb-3 reveal reveal-pop reveal-delay-1" style={{ maxWidth: '30rem' }}>
                   <div className="d-flex justify-content-start gap-4">
                     <div className="p-4 rounded-circle"><i className="fa-solid fa-code" /></div>
                     <div className="card-body">
@@ -39,7 +39,7 @@ export default function AboutSection() {
                 </div>
               </div>
               <div className="row">
-                <div className="card border-danger mb-3" style={{ maxWidth: '30rem' }}>
+                <div className="card border-danger mb-3 reveal reveal-pop reveal-delay-2" style={{ maxWidth: '30rem' }}>
                   <div className="d-flex justify-content-start gap-4">
                     <div className="p-4 rounded-circle"><i className="fa-solid fa-user" /></div>
                     <div className="card-body">
@@ -50,7 +50,7 @@ export default function AboutSection() {
                 </div>
               </div>
               <div className="row">
-                <div className="card border-danger mb-3" style={{ maxWidth: '30rem' }}>
+                <div className="card border-danger mb-3 reveal reveal-pop reveal-delay-3" style={{ maxWidth: '30rem' }}>
                   <div className="d-flex justify-content-start gap-4">
                     <div className="p-4 rounded-circle"><i className="fa-solid fa-pen-nib" /></div>
                     <div className="card-body">

@@ -6,8 +6,11 @@ import SkillsSection from './components/SkillsSection';
 import ProjectsSection from './components/ProjectsSection';
 import ContactSection from './components/ContactSection';
 import ScrollToTopButton from './components/ScrollToTopButton';
+import { useRevealOnScroll } from './hooks/useRevealOnScroll';
 
 export default function App() {
+  useRevealOnScroll();
+
   return (
     <>
       <Navbar />

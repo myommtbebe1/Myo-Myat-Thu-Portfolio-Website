@@ -15,60 +15,54 @@ export const skills = [
 export const projects = [
   {
     title: 'OO smoothiee Website',
-    image: '/image/5.png',
+    image: '/image/smoothiee.png',
     text: 'A responsive landing page built with HTML and CSS, showcasing smoothie products with sections for benefits, gallery, and feedback.',
     repo: 'https://github.com/myommtbebe1/Smoothie_website',
-    demo: 'https://smoothie-website.vercel.app'
+    demo: 'https://smoothie-website.vercel.app',
+    category: 'website'
   },
   {
     title: 'Cimso By Groove',
-    image: '/image/4.png',
+    image: '/image/Eternora.png',
     text: 'Winner of the 2025 Hackathon organized by the Information and Communication Technology Program, International College, in collaboration with the International Office and CiMSO Southeast Asia, Co., Ltd.',
-    repo: 'https://github.com/myommtbebe1'
+    repo: 'https://github.com/myommtbebe1',
+    category: 'website'
   },
   {
     title: 'Nom Nom Pop Noodle Website',
-    image: '/image/3.png',
+    image: '/image/burgerwebsite.png',
     text: 'An interactive noodle shop website developed using HTML, CSS, and JavaScript, featuring a dynamic menu, testimonials, and contact form.',
     repo: 'https://github.com/myommtbebe1/nomnompop',
-    demo: 'https://nomnompop.vercel.app'
+    demo: 'https://nomnompop.vercel.app',
+    category: 'website',
   },
   {
     title: 'The Sunday Bite Burger Website',
-    image: '/image/2.png',
+    image: '/image/sundaybite.png',
     text: 'A modern food ordering website built with React, Tailwind CSS, Vite, and React Router DOM, featuring reusable components, responsive design, and smooth navigation.',
     repo: 'https://github.com/myommtbebe1/react-fastfoodpage',
-    demo: 'https://react-fastfoodpage.vercel.app'
-  },
-  {
-    title: 'Simple Blog Website',
-    image: '/image/1.png',
-    text: 'A minimal blog application created with React and React Router, designed for seamless navigation between pages and a clean, user-friendly layout.',
-    repo: 'https://github.com/myommtbebe1/simple-blog',
-    demo: 'https://simple-blog-beige-chi.vercel.app'
+    demo: 'https://react-fastfoodpage.vercel.app',
+    category: 'website'
   },
   {
     title: 'Hidi Movie React',
-    image: '/image/7.png',
+    image: '/image/hidimovie.png',
     text: 'A dynamic movie channel platform built with Vite and styled using TailwindCSS with Flowbite React components. It integrates TMDb API data and uses React Redux and React Router DOM for navigation and state management.',
     repo: 'https://github.com/myommtbebe1/movie_channel',
-    demo: 'https://movie-channel-drab.vercel.app/'
+    demo: 'https://movie-channel-drab.vercel.app/',
+    category: 'website'
   },
-  {
-    title: 'Weather & Clock App',
-    image: '/image/6.png',
-    text: 'A responsive weather application built with React and Bootstrap, integrated with OpenWeatherMap API via Axios plus a live React Clock component.',
-    repo: 'https://github.com/myommtbebe1/React_Weather_App',
-    demo: 'https://react-weather-app-lemon-ten.vercel.app/'
-  },
+  
   {
     title: '3D Room using Blender',
     image: '/image/orthographic.png',
-    text: 'A cozy, low-poly 3D room environment created in Blender to showcase interior modeling, lighting, and rendering skills.'
+    text: 'A cozy, low-poly 3D room environment created in Blender to showcase interior modeling, lighting, and rendering skills.',
+    category: 'blender',
   },
   {
     title: '3D model Microwave',
     image: '/image/week_3_assigment.png',
-    text: 'A realistic 3D microwave model designed in Blender with detailed buttons, textures, materials, and rendering.'
-  }
+    text: 'A realistic 3D microwave model designed in Blender with detailed buttons, textures, materials, and rendering.',
+    category: 'blender',
+  },
 ];
