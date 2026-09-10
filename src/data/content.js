@@ -26,6 +26,7 @@ export const projects = [
     image: '/image/Eternora.png',
     text: 'Winner of the 2025 Hackathon organized by the Information and Communication Technology Program, International College, in collaboration with the International Office and CiMSO Southeast Asia, Co., Ltd.',
     repo: 'https://github.com/myommtbebe1',
+    demo: 'https://hotel-eternora-dashboard.vercel.app',
     category: 'website'
   },
   {

@@ -21,8 +21,6 @@ export default function App() {
         <ProjectsSection />
         <ContactSection />
       </div>
-
-      <div style={{ height: '20px' }} />
       <ScrollToTopButton />
     </>
   );

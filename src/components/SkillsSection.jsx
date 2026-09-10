@@ -7,11 +7,6 @@ const FILTERS = [
   { id: 'graphic', label: 'Graphic skill' },
 ];
 
-function splitIntoColumns(items) {
-  const mid = Math.ceil(items.length / 2);
-  return [items.slice(0, mid), items.slice(mid)];
-}
-
 export default function SkillsSection() {
   const [activeFilter, setActiveFilter] = useState('all');
 
@@ -20,7 +15,27 @@ export default function SkillsSection() {
     return skills.filter((skill) => skill.category === activeFilter);
   }, [activeFilter]);
 
-  const columns = useMemo(() => splitIntoColumns(filteredSkills), [filteredSkills]);
+  const groupedSkills = useMemo(
+    () =>
+      FILTERS.filter((filter) => filter.id !== 'all').map((filter) => ({
+        ...filter,
+        items: skills.filter((skill) => skill.category === filter.id),
+      })),
+    []
+  );
+
+  const renderChips = (items) => (
+    <div className="skills-chip-wrap">
+      {items.map((skill, index) => (
+        <span
+          key={skill.name}
+          className={`skills-chip reveal reveal-pop reveal-delay-${Math.min(index + 1, 6)}`}
+        >
+          {skill.name}
+        </span>
+      ))}
+    </div>
+  );
 
   return (
     <section id="skills" className="skills-section">
@@ -42,37 +57,21 @@ export default function SkillsSection() {
           ))}
         </div>
 
-        <div className="row px-3 skills-grid" key={activeFilter}>
-          {columns.map((column, colIndex) => (
-            <div className="col-md-6" key={colIndex}>
-              {column.map((skill, skillIndex) => {
-                const delayClass = `reveal-delay-${Math.min((colIndex * 3 + skillIndex) % 6 + 1, 6)}`;
-                return (
-                <div className="row justify-content-around" key={skill.name}>
-                  <div className={`card border-danger mb-3 skills-card reveal reveal-pop ${delayClass}`}>
-                    <div className="d-flex justify-content-start gap-4">
-                      <div className="card-body">
-                        <h5 className="text-start">{skill.name}</h5>
-                        <div className="progress skills-progress">
-                          <div
-                            className="progress-bar bg-warning"
-                            role="progressbar"
-                            style={{ width: skill.width, color: 'black' }}
-                            aria-valuenow={parseInt(skill.label, 10)}
-                            aria-valuemin="0"
-                            aria-valuemax="100"
-                          >
-                            {skill.label}
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+        <div className="skills-cloud reveal reveal-pop reveal-delay-2" key={activeFilter}>
+          {activeFilter === 'all'
+            ? groupedSkills.map((group) => (
+                <div className="skills-category-block" key={group.id}>
+                  <button
+                    type="button"
+                    className="skills-category-heading"
+                    onClick={() => setActiveFilter(group.id)}
+                  >
+                    {group.label}
+                  </button>
+                  {renderChips(group.items)}
                 </div>
-                );
-              })}
-            </div>
-          ))}
+              ))
+            : renderChips(filteredSkills)}
         </div>
       </div>
     </section>
